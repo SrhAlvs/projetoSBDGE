@@ -1,0 +1,113 @@
+2026-11-29 14:26:51
+FAILED_ATTEMPT
+usuario=joao
+resultado=FALHA
+motivo=SENHA_INCORRETA
+
+2026-11-29 14:27:05
+FAILED_ATTEMPT
+usuario=fantasminha
+resultado=FALHA
+motivo=USUARIO_NAO_ENCONTRADO
+
+2026-11-29 14:27:20
+LOGIN
+usuario=joao
+resultado=SUCESSO
+
+2026-11-29 14:28:21
+LOGOUT
+usuario=joao
+resultado=SUCESSO
+
+2026-11-29 14:29:04
+LOGIN
+usuario=joao
+resultado=SUCESSO
+
+2026-11-29 14:32:45
+FAILED_ATTEMPT
+usuario=2
+resultado=FALHA
+motivo=USUARIO_NAO_ENCONTRADO
+
+2026-11-29 14:32:56
+FAILED_ATTEMPT
+usuario=joao
+resultado=FALHA
+motivo=SENHA_INCORRETA
+
+2026-11-29 14:33:29
+LOGIN
+usuario=joao
+resultado=SUCESSO
+
+2026-11-29 14:34:22
+LOGOUT
+usuario=joao
+resultado=SUCESSO
+
+2026-11-29 15:04:03
+LOGIN
+usuario=joao
+resultado=SUCESSO
+
+2026-11-29 15:04:21
+SALE_CREATE
+usuario=joao
+operacao=SALE_CREATE
+resultado=SUCCESS
+venda=2
+cliente_id=NAO_IDENTIFICADO
+descricao=Venda #2 aberta com status PENDING.
+
+2026-11-29 15:06:30
+VENDA
+usuario=joao
+operacao=VENDA
+resultado=ROLLBACK
+venda=2
+motivo=ESTOQUE_INSUFICIENTE
+descricao=Transação revertida na venda #2: (conn=84) Estoque insuficiente para um ou mais produtos da venda.
+
+2026-11-29 15:09:23
+LOGOUT
+usuario=joao
+resultado=SUCESSO
+
+2026-11-29 15:09:40
+LOGIN
+usuario=mariana
+resultado=SUCESSO
+
+2026-11-29 15:12:48
+FAILED_ATTEMPT
+usuario=joao
+resultado=FALHA
+motivo=SENHA_INCORRETA
+
+2026-11-29 15:12:57
+LOGIN
+usuario=joao
+resultado=SUCESSO
+
+2026-11-29 15:13:47
+LOGOUT
+usuario=joao
+resultado=SUCESSO
+
+2026-11-29 15:13:55
+LOGIN
+usuario=mariana
+resultado=SUCESSO
+
+2026-11-29 15:15:24
+LOGIN
+usuario=admin
+resultado=SUCESSO
+
+2026-11-29 15:26:18
+LOGIN
+usuario=mariana
+resultado=SUCESSO
+
