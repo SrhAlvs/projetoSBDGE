@@ -5,8 +5,6 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b09908ef-57b0-4de0-9016-128cd73cdf9b" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources/a4e6455c-ab21-4740-adea-2028e2811418.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/a4e6455c-ab21-4740-adea-2028e2811418.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources/a4e6455c-ab21-4740-adea-2028e2811418/storage_v2/_src_/schema/projetoSBDGE.MBgCsg.zip" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/a4e6455c-ab21-4740-adea-2028e2811418/storage_v2/_src_/schema/projetoSBDGE.MBgCsg.zip" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/data_source_mapping.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/data_source_mapping.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
@@ -32,61 +30,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0145495432767972" />
-      <entry key="MS500" value="1.9521228680552536" />
-      <entry key="S2" value="3.596866430798562" />
-      <entry key="S5" value="6.130215691852646" />
-      <entry key="S10" value="10.387733461933319" />
-      <entry key="S30" value="23.76721588474828" />
-      <entry key="S60" value="33.70298665565665" />
-      <entry key="M2" value="41.418466697777916" />
-      <entry key="M5" value="49.71602446784432" />
-      <entry key="M10" value="62.087794357534165" />
-      <entry key="M15" value="72.98017413367108" />
-      <entry key="M30" value="93.85525596382234" />
-      <entry key="H1" value="111.58500712521526" />
-      <entry key="H2" value="123.6713663731876" />
-      <entry key="H4" value="146.29350320090685" />
-      <entry key="D1" value="839.949281775695" />
-      <entry key="W1" value="1629.654868804978" />
+      <entry key="MS100" value="1.430045689578685" />
+      <entry key="MS500" value="2.812774518677303" />
+      <entry key="S2" value="5.2614323843381685" />
+      <entry key="S5" value="9.199191519540875" />
+      <entry key="S10" value="14.828945418348084" />
+      <entry key="S30" value="33.41690797317031" />
+      <entry key="S60" value="53.020939450372495" />
+      <entry key="M2" value="72.56800017162226" />
+      <entry key="M5" value="90.36421293362133" />
+      <entry key="M10" value="97.7391568141776" />
+      <entry key="M15" value="100.38873583010229" />
+      <entry key="M30" value="103.14690517380458" />
+      <entry key="H1" value="105.45157937011236" />
+      <entry key="H2" value="116.34959281971615" />
+      <entry key="H4" value="149.4145682273595" />
+      <entry key="D1" value="792.888829208562" />
+      <entry key="W1" value="1689.4990127943852" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="7.964370937092657E-173" />
-      <entry key="MS500" value="3.803910549551626E-35" />
-      <entry key="S2" value="2.4834623133599698E-9" />
-      <entry key="S5" value="3.614290278320434E-4" />
-      <entry key="S10" value="0.019011286853657303" />
-      <entry key="S30" value="0.26689299276182293" />
-      <entry key="S60" value="0.5166168723162482" />
-      <entry key="M2" value="0.7187606502280495" />
-      <entry key="M5" value="0.8762614727503129" />
-      <entry key="M10" value="0.936088389389759" />
-      <entry key="M15" value="0.9569250107845303" />
-      <entry key="M30" value="0.9782254396531644" />
-      <entry key="H1" value="0.9890537532420358" />
-      <entry key="H2" value="0.9988613564355633" />
-      <entry key="H4" value="1.2968134701655214" />
-      <entry key="D1" value="11.326769517836354" />
-      <entry key="W1" value="19.974401082978083" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="8.33688252565684E-253" />
+      <entry key="S60" value="9.130653057507329E-127" />
+      <entry key="M2" value="9.555445074672005E-64" />
+      <entry key="M5" value="6.195842483585049E-26" />
+      <entry key="M10" value="2.4891449302089766E-13" />
+      <entry key="M15" value="3.957006734477842E-9" />
+      <entry key="M30" value="6.290474333846578E-5" />
+      <entry key="H1" value="0.00793125870789105" />
+      <entry key="H2" value="0.08944711182167238" />
+      <entry key="H4" value="0.3880682106784527" />
+      <entry key="D1" value="9.26355794818289" />
+      <entry key="W1" value="19.408782946279278" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9207429660141905" />
-      <entry key="MS500" value="1.915903427594816" />
-      <entry key="S2" value="3.5804232832982597" />
-      <entry key="S5" value="6.118977461344381" />
-      <entry key="S10" value="10.388061460642158" />
-      <entry key="S30" value="23.975074095927635" />
-      <entry key="S60" value="34.161434307408804" />
-      <entry key="M2" value="42.096063535872034" />
-      <entry key="M5" value="50.57163292085602" />
-      <entry key="M10" value="63.01201755989044" />
-      <entry key="M15" value="73.92840691717014" />
-      <entry key="M30" value="94.82834965354131" />
-      <entry key="H1" value="112.57113461042239" />
-      <entry key="H2" value="124.66863485024416" />
-      <entry key="H4" value="147.5893846344379" />
-      <entry key="D1" value="851.2753133622259" />
-      <entry key="W1" value="1649.6290826222705" />
+      <entry key="MS100" value="1.307479641518557" />
+      <entry key="MS500" value="2.7629099643553414" />
+      <entry key="S2" value="5.23403037314648" />
+      <entry key="S5" value="9.179182918314783" />
+      <entry key="S10" value="14.81295454486622" />
+      <entry key="S30" value="33.40491431499078" />
+      <entry key="S60" value="53.01113510878048" />
+      <entry key="M2" value="72.56110134585053" />
+      <entry key="M5" value="90.36070419755902" />
+      <entry key="M10" value="97.73724486276654" />
+      <entry key="M15" value="100.3874232633678" />
+      <entry key="M30" value="103.14629170989855" />
+      <entry key="H1" value="105.45914405253683" />
+      <entry key="H2" value="116.43872444306952" />
+      <entry key="H4" value="149.80227077901785" />
+      <entry key="D1" value="802.1517691386048" />
+      <entry key="W1" value="1708.907611704744" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -101,31 +99,35 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/home/sal-alves/Documentos/repositorios/projetoSBDGE/database/trigger.sql&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Libraries&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;SQL Dialects&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Downloaded.Files.Path.Enabled": "false",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Repository.Attach.Annotations": "false",
+    "Repository.Attach.JavaDocs": "false",
+    "Repository.Attach.Sources": "false",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/sal-alves/Documentos/repositorios/projetoSBDGE/database/trigger.sql",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.jshint": "",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "SQL Dialects"
   },
-  &quot;keyToStringList&quot;: {
-    &quot;DatabaseDriversLRU&quot;: [
-      &quot;mariadb&quot;
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "mariadb"
     ]
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$" />
