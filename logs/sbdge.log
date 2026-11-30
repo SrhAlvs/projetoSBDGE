@@ -269,3 +269,424 @@ LOGOUT
 usuario=joao
 resultado=SUCESSO
 
+2026-11-30 16:35:51
+LOGIN
+usuario=admin
+resultado=SUCESSO
+
+2026-11-30 16:36:54
+EMPLOYEE_CREATE
+usuario=admin
+operacao=EMPLOYEE_CREATE
+resultado=SUCCESS
+descricao=Funcionário #7 cadastrado: Vitor de Albuquerque (ADMINISTRATOR)
+
+2026-11-30 16:37:26
+USER_CREATE
+usuario=admin
+operacao=USER_CREATE
+resultado=SUCCESS
+descricao=Usuário #7 (vitor) criado com perfil ADMIN
+
+2026-11-30 16:37:54
+USER_ROLE_UPDATE
+usuario=admin
+operacao=USER_ROLE_UPDATE
+resultado=SUCCESS
+descricao=Perfil do usuário #7 alterado para VIEWER
+
+2026-11-30 16:38:19
+USER_PASSWORD_RESET
+usuario=admin
+operacao=USER_PASSWORD_RESET
+resultado=SUCCESS
+descricao=Senha do usuário #7 redefinida com novo hash BCrypt.
+
+2026-11-30 16:38:30
+USER_STATUS_UPDATE
+usuario=admin
+operacao=USER_STATUS_UPDATE
+resultado=SUCCESS
+descricao=Conta de usuário #7 desativada.
+
+2026-11-30 16:38:46
+EMPLOYEE_STATUS_UPDATE
+usuario=admin
+operacao=EMPLOYEE_STATUS_UPDATE
+resultado=SUCCESS
+descricao=Funcionário #7 desativado.
+
+2026-11-30 16:40:27
+PRODUCT_CREATE
+usuario=admin
+operacao=PRODUCT_CREATE
+resultado=SUCCESS
+descricao=PRODUCT #8 (MON-000002) cadastrado: Monitor com definição Ultra Mega Blaster Boa
+
+2026-11-30 16:41:27
+PRODUCT_UPDATE
+usuario=admin
+operacao=PRODUCT_UPDATE
+resultado=SUCCESS
+descricao=Produto #8 atualizado. Preço alterado de R$ 10000.00 para R$ 11000 (auditado via trigger).
+
+2026-11-30 16:41:47
+PRODUCT_STATUS_UPDATE
+usuario=admin
+operacao=PRODUCT_STATUS_UPDATE
+resultado=SUCCESS
+descricao=Produto #8 desativado.
+
+2026-11-30 16:42:10
+EXCLUIR_PRODUTO
+usuario=admin
+operacao=EXCLUIR_PRODUTO
+resultado=ERROR
+descricao=Não é possível excluir este registro porque existem outros dados vinculados a ele.
+
+2026-11-30 16:43:09
+CATEGORY_CREATE
+usuario=admin
+operacao=CATEGORY_CREATE
+resultado=SUCCESS
+descricao=Categoria #7 cadastrada: Limpeza Interna
+
+2026-11-30 16:44:17
+CUSTOMER_CREATE
+usuario=admin
+operacao=CUSTOMER_CREATE
+resultado=SUCCESS
+descricao=Cliente #4 cadastrado: Ana Maria Braga
+
+2026-11-30 16:44:35
+CUSTOMER_DELETE
+usuario=admin
+operacao=CUSTOMER_DELETE
+resultado=SUCCESS
+descricao=Cliente #4 excluído.
+
+2026-11-30 16:46:58
+LOGOUT
+usuario=admin
+resultado=SUCESSO
+
+2026-11-30 16:47:14
+LOGIN
+usuario=joao
+resultado=SUCESSO
+
+2026-11-30 16:47:38
+SALE_CREATE
+usuario=joao
+operacao=SALE_CREATE
+resultado=SUCCESS
+venda=4
+cliente_id=3
+descricao=Venda #4 aberta com status PENDING.
+
+2026-11-30 16:48:20
+VENDA
+usuario=joao
+operacao=VENDA
+resultado=ROLLBACK
+venda=4
+motivo=PAGAMENTO_INSUFICIENTE
+descricao=Transação revertida na venda #4: (conn=98) Valor total pago insuficiente para quitar a venda.
+
+2026-11-30 16:49:27
+VENDA
+usuario=joao
+operacao=VENDA
+resultado=SUCCESS
+venda=4
+descricao=Venda #4 finalizada com sucesso.
+
+2026-11-30 16:49:53
+LOGOUT
+usuario=joao
+resultado=SUCESSO
+
+2026-11-30 16:50:06
+LOGIN
+usuario=mariana
+resultado=SUCESSO
+
+2026-11-30 16:50:49
+INVENTORY_MOVEMENT
+usuario=mariana
+operacao=INVENTORY_MOVEMENT
+resultado=SUCCESS
+produto_id=4
+tipo=ENTRY
+quantidade=5
+descricao=Movimentação ENTRY de 5 un. no produto #4 | Motivo: Porque sim
+
+2026-11-30 16:51:48
+INVENTORY_MOVEMENT
+usuario=mariana
+operacao=INVENTORY_MOVEMENT
+resultado=SUCCESS
+produto_id=8
+tipo=ADJUSTMENT_IN
+quantidade=6
+descricao=Movimentação ADJUSTMENT_IN de 6 un. no produto #8 | Motivo: Cara, eu quis
+
+2026-11-30 16:52:04
+LOGOUT
+usuario=mariana
+resultado=SUCESSO
+
+2026-11-30 16:52:34
+LOGIN
+usuario=fernanda
+resultado=SUCESSO
+
+2026-11-30 16:53:19
+SUPPLIER_CREATE
+usuario=fernanda
+operacao=SUPPLIER_CREATE
+resultado=SUCCESS
+descricao=Fornecedor #3 cadastrado: Lalala pipoca
+
+2026-11-30 16:53:33
+SUPPLIER_DELETE
+usuario=fernanda
+operacao=SUPPLIER_DELETE
+resultado=SUCCESS
+descricao=Fornecedor #3 excluído.
+
+2026-11-30 16:53:57
+LOGOUT
+usuario=fernanda
+resultado=SUCESSO
+
+2026-11-30 16:54:10
+FAILED_ATTEMPT
+usuario=fantasma
+resultado=FALHA
+motivo=USUARIO_NAO_ENCONTRADO
+
+2026-11-30 16:54:21
+FAILED_ATTEMPT
+usuario=joao
+resultado=FALHA
+motivo=SENHA_INCORRETA
+
+2026-11-30 16:54:43
+LOGIN
+usuario=fernanda
+resultado=SUCESSO
+
+2026-11-30 16:55:10
+LOGOUT
+usuario=fernanda
+resultado=SUCESSO
+
+2026-11-30 17:07:43
+LOGIN
+usuario=admin
+resultado=SUCESSO
+
+2026-11-30 17:08:13
+USER_STATUS_UPDATE
+usuario=admin
+operacao=USER_STATUS_UPDATE
+resultado=SUCCESS
+descricao=Conta de usuário #7 ativada.
+
+2026-11-30 17:08:29
+EMPLOYEE_STATUS_UPDATE
+usuario=admin
+operacao=EMPLOYEE_STATUS_UPDATE
+resultado=SUCCESS
+descricao=Funcionário #7 ativado.
+
+2026-11-30 17:08:52
+USER_ROLE_UPDATE
+usuario=admin
+operacao=USER_ROLE_UPDATE
+resultado=SUCCESS
+descricao=Perfil do usuário #7 alterado para ADMIN
+
+2026-11-30 17:09:37
+EMPLOYEE_CREATE
+usuario=admin
+operacao=EMPLOYEE_CREATE
+resultado=SUCCESS
+descricao=Funcionário #8 cadastrado: Sal Alves Soares do Nascimento (ADMINISTRATOR)
+
+2026-11-30 17:10:09
+USER_CREATE
+usuario=admin
+operacao=USER_CREATE
+resultado=SUCCESS
+descricao=Usuário #8 (salalves) criado com perfil ADMIN
+
+2026-11-30 17:11:01
+PRODUCT_UPDATE
+usuario=admin
+operacao=PRODUCT_UPDATE
+resultado=SUCCESS
+descricao=Produto #8 atualizado. Preço alterado de R$ 11000.00 para R$ 10200 (auditado via trigger).
+
+2026-11-30 17:11:40
+INVENTORY_MOVEMENT
+usuario=admin
+operacao=INVENTORY_MOVEMENT
+resultado=SUCCESS
+produto_id=7
+tipo=ENTRY
+quantidade=3
+descricao=Movimentação ENTRY de 3 un. no produto #7 | Motivo: lalallalalal
+
+2026-11-30 17:13:24
+LOGOUT
+usuario=admin
+resultado=SUCESSO
+
+2026-11-30 17:13:32
+LOGIN
+usuario=joao
+resultado=SUCESSO
+
+2026-11-30 17:14:03
+CUSTOMER_CREATE
+usuario=joao
+operacao=CUSTOMER_CREATE
+resultado=SUCCESS
+descricao=Cliente #5 cadastrado: Maria Joana da Silva
+
+2026-11-30 17:14:31
+CUSTOMER_UPDATE
+usuario=joao
+operacao=CUSTOMER_UPDATE
+resultado=SUCCESS
+descricao=Cliente #5 atualizado.
+
+2026-11-30 17:14:55
+SALE_CREATE
+usuario=joao
+operacao=SALE_CREATE
+resultado=SUCCESS
+venda=5
+cliente_id=5
+descricao=Venda #5 aberta com status PENDING.
+
+2026-11-30 17:17:05
+VENDA
+usuario=joao
+operacao=VENDA
+resultado=ROLLBACK
+venda=5
+motivo=PAGAMENTO_INSUFICIENTE
+descricao=Transação revertida na venda #5: (conn=236) Valor total pago insuficiente para quitar a venda.
+
+2026-11-30 17:17:18
+VENDA
+usuario=joao
+operacao=VENDA
+resultado=SUCCESS
+venda=5
+descricao=Venda #5 finalizada com sucesso.
+
+2026-11-30 17:17:39
+LOGOUT
+usuario=joao
+resultado=SUCESSO
+
+2026-11-30 17:17:47
+LOGIN
+usuario=mariana
+resultado=SUCESSO
+
+2026-11-30 17:18:14
+INVENTORY_MOVEMENT
+usuario=mariana
+operacao=INVENTORY_MOVEMENT
+resultado=SUCCESS
+produto_id=4
+tipo=ENTRY
+quantidade=3
+descricao=Movimentação ENTRY de 3 un. no produto #4 | Motivo: aaaaaaaaaaaa
+
+2026-11-30 17:18:54
+INVENTORY_MOVEMENT
+usuario=mariana
+operacao=INVENTORY_MOVEMENT
+resultado=SUCCESS
+produto_id=8
+tipo=ADJUSTMENT_OUT
+quantidade=6
+descricao=Movimentação ADJUSTMENT_OUT de 6 un. no produto #8 | Motivo: roubaram
+
+2026-11-30 17:19:18
+LOGOUT
+usuario=mariana
+resultado=SUCESSO
+
+2026-11-30 17:19:28
+LOGIN
+usuario=fernanda
+resultado=SUCESSO
+
+2026-11-30 17:20:10
+EXCLUIR_PRODUTO
+usuario=fernanda
+operacao=EXCLUIR_PRODUTO
+resultado=ERROR
+descricao=Não é possível excluir este registro porque existem outros dados vinculados a ele.
+
+2026-11-30 17:20:30
+CATEGORY_DELETE
+usuario=fernanda
+operacao=CATEGORY_DELETE
+resultado=SUCCESS
+descricao=Categoria #7 excluída.
+
+2026-11-30 17:20:46
+LOGOUT
+usuario=fernanda
+resultado=SUCESSO
+
+2026-11-30 17:20:59
+LOGIN
+usuario=salalves
+resultado=SUCESSO
+
+2026-11-30 17:21:03
+LOGOUT
+usuario=salalves
+resultado=SUCESSO
+
+2026-11-30 17:21:12
+FAILED_ATTEMPT
+usuario=salalves
+resultado=FALHA
+motivo=SENHA_INCORRETA
+
+2026-11-30 17:21:22
+FAILED_ATTEMPT
+usuario=mariazinha
+resultado=FALHA
+motivo=USUARIO_NAO_ENCONTRADO
+
+2026-11-30 17:22:04
+LOGIN
+usuario=admin
+resultado=SUCESSO
+
+2026-11-30 17:23:11
+LOGOUT
+usuario=admin
+resultado=SUCESSO
+
+2026-11-30 17:38:27
+LOGIN
+usuario=admin
+resultado=SUCESSO
+
+2026-11-30 17:38:40
+LOGOUT
+usuario=admin
+resultado=SUCESSO
+
