@@ -2,9 +2,13 @@ import config.SessionContext;
 import exception.BusinessException;
 import exception.CancelOperationException;
 import service.AuthService;
+import ui.CustomerMenu;
 import ui.InventoryMenu;
+import ui.ProductMenu;
 import ui.ReportMenu;
 import ui.SaleMenu;
+import ui.SupplierMenu;
+import ui.UserMenu;
 import util.ConsoleUtil;
 
 public class Main {
@@ -124,7 +128,10 @@ public class Main {
         switch (role) {
             case "ADMIN" -> {
                 switch (option) {
-                    case 1, 2, 3, 4 -> pendingBlockB();
+                    case 1 -> UserMenu.showMenu();
+                    case 2 -> ProductMenu.showMenu();
+                    case 3 -> CustomerMenu.showMenu();
+                    case 4 -> SupplierMenu.showMenu();
                     case 5 -> InventoryMenu.showMenu();
                     case 6 -> SaleMenu.showMenu();
                     case 7 -> ReportMenu.showAuditHistory();
@@ -135,7 +142,9 @@ public class Main {
             }
             case "MANAGER" -> {
                 switch (option) {
-                    case 1, 2, 3 -> pendingBlockB();
+                    case 1 -> ProductMenu.showMenu();
+                    case 2 -> CustomerMenu.showMenu();
+                    case 3 -> SupplierMenu.showMenu();
                     case 4 -> InventoryMenu.showMenu();
                     case 5 -> SaleMenu.showMenu();
                     case 6 -> ReportMenu.showAuditHistory();
@@ -146,7 +155,7 @@ public class Main {
             }
             case "SALESPERSON" -> {
                 switch (option) {
-                    case 1 -> pendingBlockB();
+                    case 1 -> CustomerMenu.showMenu();
                     case 2 -> { ReportMenu.showProductCatalog(false); ConsoleUtil.pause(); }
                     case 3 -> SaleMenu.showSalespersonSaleFlow();
                     case 4 -> SaleMenu.consultSalesFlow();
@@ -173,11 +182,6 @@ public class Main {
             }
             default -> invalidOption();
         }
-    }
-
-    private static void pendingBlockB() {
-        System.out.println("\nMódulo de cadastros será conectado no Bloco B.");
-        ConsoleUtil.pause();
     }
 
     private static void invalidOption() {
